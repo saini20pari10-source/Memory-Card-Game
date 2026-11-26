@@ -1,0 +1,115 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #080d27, #30145b);
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.game {
+    width: 100%;
+    max-width: 480px;
+    text-align: center;
+    background: #111b3c;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px #0008;
+}
+
+h1 {
+    color: #42e8f5;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #c5c9e9;
+    margin-bottom: 22px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.stats div {
+    background: #26345f;
+    padding: 12px 8px;
+    border-radius: 10px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.card {
+    aspect-ratio: 1;
+    border: 2px solid #7655ff;
+    border-radius: 12px;
+    background: #39247b;
+    color: white;
+    font-size: clamp(24px, 7vw, 36px);
+    cursor: pointer;
+    transition: transform 0.25s, background 0.25s;
+}
+
+.card:hover {
+    transform: scale(1.04);
+}
+
+.card.flipped,
+.card.matched {
+    background: #e8faff;
+    color: #151b38;
+    border-color: #42e8f5;
+}
+
+.card.matched {
+    background: #baffd0;
+    cursor: default;
+}
+
+#message {
+    margin: 20px 0 12px;
+    color: #42e8f5;
+    min-height: 24px;
+}
+
+#restart {
+    border: none;
+    border-radius: 10px;
+    background: #8955ff;
+    color: white;
+    padding: 13px 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#restart:hover {
+    background: #6d3bdf;
+}
+
+@media (max-width: 380px) {
+    .game {
+        padding: 15px;
+    }
+
+    .grid {
+        gap: 7px;
+    }
+}
